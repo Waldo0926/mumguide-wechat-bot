@@ -155,7 +155,7 @@ read by hand against their passages. The current numbers are in [docs/EVAL.md](d
   builds it, `python -m wxbot search 问题` shows the top 5. See [docs/OPERATIONS.md](docs/OPERATIONS.md) §10.
 - Nightly backup of the knowledge base, and an export of the taught answers that leaves out user data.
 - Students' questions are kept for `WXBOT_LOG_DAYS` (90) and then deleted, and anyone can send `删除我的数据` to delete
-  everything stored about them (the introduction does not mention it; the owner decided users need not be told).
+  everything stored about them.
 
 ### Owner commands (sent to the ClawBot chat, or to MonashGuide from the owner's WeChat)
 

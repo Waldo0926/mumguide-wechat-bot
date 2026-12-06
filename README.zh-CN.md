@@ -1,5 +1,8 @@
 # MUMGuide WeChat Bot：马莫百科问答机器人
 
+> [!WARNING]
+> **已归档快照**：当前开发与线上部署已迁移至[Waldo0926/wechat-bot](https://github.com/Waldo0926/wechat-bot)。本仓库仅保留为历史快照，不再更新。
+
 [![Tests](https://github.com/Waldo0926/mumguide-wechat-bot/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Waldo0926/mumguide-wechat-bot/actions/workflows/tests.yml)
 [![在线率](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWaldo0926%2Fuptime%2FHEAD%2Fapi%2Fmumguide-bot%2Fuptime.json)](https://waldo0926.github.io/uptime/history/mumguide-bot)
 [![License](https://img.shields.io/badge/License-All_Rights_Reserved-dc2626)](LICENSE)
